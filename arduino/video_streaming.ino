@@ -19,8 +19,8 @@
 
 #include "camera_pins.h"
 
-const char* ssid = "KT_WiFi_2G_54CA";
-const char* password = "bjd64cb275";
+const char* ssid = "wifi";
+const char* password = "pwd";
 
 void startCameraServer();
 
